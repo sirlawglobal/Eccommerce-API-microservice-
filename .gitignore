@@ -1,0 +1,40 @@
+# Compiled output
+/dist
+/node_modules
+
+# Services
+services/*/node_modules
+services/*/dist
+gateway/node_modules
+gateway/dist
+common/node_modules
+common/dist
+
+# Environment variables
+.env
+services/*/.env
+gateway/.env
+
+# Temporary files
+/tmp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+mysql_data/
+.docker/
+
+# Coverage
+/coverage
